@@ -1,1 +1,1 @@
-Welcome to the sysu-junior-ise-study wiki!
+本wiki用于课程的笔记整理，格式请参考已发布的页面
